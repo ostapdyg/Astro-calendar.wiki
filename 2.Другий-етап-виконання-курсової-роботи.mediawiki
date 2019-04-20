@@ -19,6 +19,28 @@
 
 ----
 ===Опис вхідних даних===
+Використовуються дані з вебсайту https://in-the-sky.org у форматі ics. 
+
+Структура даних:
+
+Файл починається з 
+<code>BEGIN:VCALENDAR\n
+VERSION:2.0\n
+PRODID:-//in-the-sky.org//NONSGML v1.0//EN</code>
+
+
+Далі йдуть описи подій у такому форматі:
+<code>
+BEGIN:VEVENT(початок опису події)\n
+UID:20190101_19_100@in-the-sky.org\n
+DTSTAMP:20190101T214952Z(дата у форматі YYYMMDDTHHMMSSZ)\n
+DTSTART:20190101T214952Z(дата у форматі YYYMMDDTHHMMSSZ)\n
+SUMMARY:Conjunction of the Moon and Venus(Назва події)\n
+DESCRIPTION:The Moon and Venus share the same right ascension, at a separation of 1&deg;16&#39;. https://in-the-sky.org/news.php?id=20190101_19_100(Короткий опис і веб-посилання)\n
+URL:https://in-the-sky.org/news.php?id=20190101_19_100(веб-посилання)\n
+END:VEVENT(кінець опису події)\n
+</code>
+
 ----
 ===Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
 ----
